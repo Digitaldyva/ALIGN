@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Red Maple Leaf -->
+  <path d="M50 10 L60 35 L85 30 L70 55 L90 65 L65 80 L60 95 L50 85 L40 95 L35 80 L10 65 L30 55 L15 30 L40 35 Z" fill="#7A1F28" stroke="#7A1F28" stroke-width="2" stroke-linejoin="round"/>
+  
+  <!-- White Heart Outline -->
+  <path d="M50 45 C60 35 75 45 75 60 C75 75 50 85 50 85 C50 85 25 75 25 60 C25 45 40 35 50 45 Z" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Heartbeat Line -->
+  <path d="M30 60 L40 60 L45 50 L55 70 L60 60 L70 60" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-brand-bg: #EAF2F6;
+  --color-brand-hero-bg: #EAF2F6;
+  --color-brand-card: #FFFFFF;
+  --color-brand-border: #C2D3DF;
+  --color-brand-navy: #142B45;
+  --color-brand-body: #4A6075;
+  --color-brand-muted: #7A93A3;
+  --color-brand-burgundy: #7A1F28;
+  --color-brand-burgundy-hover: #651820;
+  --color-brand-gold: #C8A96E;
+  --color-brand-success: #1F9D63;
+  --color-brand-blue-accent: #A1C4D1;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+  body {
+    @apply bg-brand-bg text-brand-navy font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.frosted-glass {
+  @apply bg-white/40 backdrop-blur-md border border-white/20;
+}
+
+.shadow-premium {
+  box-shadow: 0 10px 30px -10px rgba(20, 43, 69, 0.08);
+}
+
+input, select, textarea {
+  @apply bg-white border border-brand-border rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-brand-burgundy/20 focus:border-brand-burgundy transition-all;
+}
+
+.btn-primary {
+  @apply bg-brand-burgundy text-white px-8 py-3 rounded-full font-medium tracking-wide transition-all duration-300 ease-out hover:bg-brand-burgundy-hover hover:-translate-y-1 hover:shadow-lg hover:shadow-brand-burgundy/20 active:translate-y-0 active:scale-[0.98] shadow-md;
+}
+
+.btn-secondary {
+  @apply border border-brand-navy text-brand-navy px-8 py-3 rounded-full font-medium tracking-wide transition-all duration-300 ease-out hover:bg-brand-navy hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-brand-navy/20 active:translate-y-0 active:scale-[0.98] shadow-sm;
+}
